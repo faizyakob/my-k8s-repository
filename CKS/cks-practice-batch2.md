@@ -950,8 +950,3 @@ usermod -s /usr/sbin/nologin contractor
 </details>
 
 ---
-
-## Next
-
-- Tell me which exercises were slow and I will weight Batch 3 toward them.
-- Batch 3 candidates (not covered yet): image signing and verification with cosign, Secrets handling, TLS/mTLS and Ingress TLS, container immutability and `readOnlyRootFilesystem` runtime checks, and a timed mixed mock exam that combines several of these in one session.

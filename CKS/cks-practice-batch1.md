@@ -874,7 +874,3 @@ env:
 
 ---
 
-## Next
-
-- Tell me which exercises felt slow and I will weight the next batch toward those topics.
-- Batch 2 will cover the 🔧 setup-heavy topics (Falco, gVisor and RuntimeClass, Cilium) and the ⚠️ Ubuntu-only ones (AppArmor, host hardening), each flagged before the exercise.
